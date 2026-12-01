@@ -1,0 +1,8 @@
+target/
+.idea/
+*.iml
+.vscode/
+*.log
+.DS_Store
+# never commit real passwords
+application-local.properties
